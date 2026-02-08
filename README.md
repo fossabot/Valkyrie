@@ -10,6 +10,7 @@
 [![GitHub releases][badge:gh-release]][url:gh-releases]
 [![Downloads][badge:marketplace-downloads]][url:plugin-homepage]
 ![Coverage][badge:coverage]
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2FValkyrie.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2FValkyrie?ref=badge_shield)
 
 [![Telegram][badge:telegram-invite]][url:telegram-invite]
 [![Slack][badge:slack-invite]][url:slack-invite]
@@ -656,3 +657,6 @@ limitations under the License.
 [url:slack-invite]: https://join.slack.com/t/composegears/shared_invite/zt-2noleve52-D~zrFPmC1cdhThsuQUW61A
 
 [url:gh-license]: https://github.com/ComposeGears/Valkyrie/blob/main/LICENSE
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2FValkyrie.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2FValkyrie?ref=badge_large)
